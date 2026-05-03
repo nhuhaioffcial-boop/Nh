@@ -1,0 +1,6 @@
+{
+  "name": "Script Decoder & Utility",
+  "description": "An applet for processing and decoding scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
